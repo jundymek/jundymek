@@ -37,4 +37,4 @@ In April 2026 my team also took **2nd place of 85** in the UGotIT AI Competition
 
 I'm open to new projects.
 
-[jundymek@gmail.com](mailto:jundymek@gmail.com) · [LinkedIn](https://www.linkedin.com/in/lukasz-dymek/) · [jundymek.com](https://www.jundymek.com)
+[LinkedIn](https://www.linkedin.com/in/lukasz-dymek/) · [jundymek.com](https://www.jundymek.com)
