@@ -1,51 +1,40 @@
-# Hi, I'm Łukasz 👋
+<a href="https://www.jundymek.com"><img src="assets/header.png" alt="Agents code. I ship. Łukasz Dymek, software engineer in Warsaw. Three pixel robots at their laptops in a green valley." width="100%"></a>
 
-Frontend-focused Fullstack Developer with **5+ years** of commercial experience building complex, enterprise-scale web applications.
+I'm Łukasz, a software engineer with 5+ years in software. I design the product, and a team of AI agents builds it in parallel, with tests and reviews at every step. You get the speed of a team and one person who answers for the result.
 
-My main stack is **React, Next.js and TypeScript**, with solid backend experience in **Python / Django** and **Node.js / Express**. I apply AI deliberately across the delivery process — spec-driven development and agent-driven implementation as disciplined engineering practices, not novelty.
+**[See how it works at jundymek.com →](https://www.jundymek.com)**
 
-## 🛠 Tech stack
+## The system behind it
 
-**Frontend:** React · Next.js · TypeScript · JavaScript · Vue.js · Tailwind CSS
+I built my own app for running a team of coding agents. I've used it on real projects since May 2026, and by 29 December it had merged **954 agent-built stories**.
 
-**Backend:** Node.js · Express · Python · Django · Django REST Framework · PostgreSQL
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/app-dark.webp">
+  <img src="assets/app-light.webp" alt="The desktop app with an example project: each agent's story moves from plan to pull request, beside the conversation with the operator." width="100%">
+</picture>
 
-**AI & Automation:** OpenAI API · LangGraph · LangChain · Claude · AI Agents · Prompt Engineering
+- **It starts with a plan.** I approve the plan before anyone writes code.
+- **Each agent works alone.** Every story gets its own copy of the code, so agents can work at the same time.
+- **Someone else checks the work.** A separate reviewer reads each story, and the tests have to pass.
+- **The release is mine.** Finished stories arrive as one pull request, and I decide whether it ships. I can approve it from my phone with Face ID.
 
-**Tools:** Docker · Git · CI/CD · Claude Code · Cursor · Figma
+## Projects
 
-## 🤖 AI-driven development
+- **[free-proxy](https://github.com/jundymek/free-proxy)**: a Python library for finding free proxies, maintained since 2019. 400+ stars and about 316,000 PyPI downloads last month.
+- **[gitnebula](https://github.com/jundymek/gitnebula)**: turns any git repository into an interactive architecture map, fully offline. Seven agents built it to my design. Try it with `npx gitnebula`.
+- **[FakerFill](https://fakerfill.com)**: a browser extension that fills forms with realistic test data.
 
-I build production features on top of LLMs — OpenAI API, LangGraph and LangChain — and treat AI as part of the engineering process itself, from planning through review.
+In April 2026 my team also took **2nd place of 85** in the UGotIT AI Competition, with agents that turn sales inquiries into offers.
 
-**Spec-driven development.** I plan with the BMAD method before a line of implementation code exists: specifications, ADRs and a versioned data contract come first, so agents implement against a decided architecture instead of improvising one.
+## What I work with
 
-**My own multi-agent harness.** I'm building and iterating on my own orchestration tooling that runs a team of Claude Code agents in parallel on a single codebase:
+- **Frontend:** TypeScript, React, Next.js, Vue.js, Tailwind CSS
+- **Backend:** Python, Django, Node.js, Express, PostgreSQL
+- **AI & automation:** Multi-agent workflows, Claude Code, Codex, OpenAI API, LangGraph, LangChain
+- **Testing & tools:** Playwright, Vitest, GitHub Actions, Docker, Git, Figma
 
-- per-agent isolation — each agent works in its own git worktree, Docker container and database
-- peer-to-peer coordination with dependency awareness, sequencing work that can't run in parallel
-- a supervisor agent that assigns and tracks the work
-- every merge gated by human review — agents propose, I decide
+## Let's talk
 
-**Where the human stays.** Architecture, orchestration, validation and review stay mine. The leverage comes from parallelism and enforced specs, not from letting a model freewheel.
+I'm open to new projects.
 
-[gitnebula](https://github.com/jundymek/gitnebula) is the proving ground for this approach — see below.
-
-## 🚀 Selected projects
-
-- **[gitnebula](https://github.com/jundymek/gitnebula)** — CLI that turns any git repository into an interactive architecture map: file tree, import graph and git history as a navigable 2D/3D visualization. Zero config, fully offline — nothing leaves your machine. TypeScript monorepo of 6 packages, delivered across 5 epics by a cohort of 7 parallel agents. Run it with [`npx gitnebula`](https://www.npmjs.com/package/gitnebula) — no install, nothing left behind.
-- **[Free Proxy](https://github.com/jundymek/free-proxy)** — open-source Python library · **399 ⭐** · **400k+ monthly PyPI downloads**
-- **[FakerFill](https://fakerfill.com)** — browser extension for automated form testing
-- **[Portfolio](https://www.jundymek.com)** — more about me and my work
-
-## 💼 Open to new opportunities
-
-I'm currently looking for a new **remote or hybrid** Frontend / Fullstack project.
-
-📍 Based in Warsaw, Poland.
-
-## 📫 Get in touch
-
-- 🌐 [jundymek.com](https://www.jundymek.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/lukasz-dymek/)
-- ✉️ [jundymek@gmail.com](mailto:jundymek@gmail.com)
+[jundymek@gmail.com](mailto:jundymek@gmail.com) · [LinkedIn](https://www.linkedin.com/in/lukasz-dymek/) · [jundymek.com](https://www.jundymek.com)
